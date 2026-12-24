@@ -2,7 +2,7 @@
 
 A deep learning project that classifies Alzheimer's disease severity from MRI brain scans into 4 stages using a fine-tuned CNN model — built with TensorFlow and PyTorch.
 
-> 🚧 **Deployment in Progress** — Web app coming soon!
+> 🚧 **Live Link** -- https://alzheimers-disease-classification.vercel.app/
 
 ---
 
