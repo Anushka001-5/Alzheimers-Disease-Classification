@@ -15,7 +15,7 @@ Taking inspiration from the research paper **"A Fine-Tuned CNN Model for Accurat
 ## ✨ Features
 
 - 4-class Alzheimer's severity classification from MRI scans
-- Inspired by a published research paper; improved on AlexNet/GoogLeNet by switching to MobileNetV3 for better accuracy, speed, and computational efficiency
+- Inspired by a published research paper; improved on AlexNet/GoogLeNet/MobileNetV3 by switching to ResNet50, for better accuracy, speed, and computational efficiency
 - Trained on 6,400 MRI images across 4 classes
 - 96.25% validation accuracy on ~1,300 test images
 - Full deep learning pipeline — preprocessing, training, evaluation
@@ -51,7 +51,7 @@ Taking inspiration from the research paper **"A Fine-Tuned CNN Model for Accurat
 2. **Model Architecture** — Fine-tuned CNN based on published research paper
 3. **Training** — Model trained on 6,400 MRI images across 4 classes
 4. **Evaluation** — 96.25% validation accuracy achieved on ~1,300 test images
-5. **Deployment** — Interactive web app for real-time predictions *(in progress)*
+5. **Deployment** — Interactive web app for real-time predictions
 
 ---
 
